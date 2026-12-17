@@ -1,19 +1,17 @@
-# 👋 Hi, I’m Asser Moustafa
-Welcome to my GitHub! I’m Asser Moustafa, currently a Research Assistant at University of Colorado, Colorado Springs and an experienced Software Engineer with a demonstrated history of excellence in AI research and software development.
+<img src="mark.svg" alt="" width="48">
 
----
+# Asser Moustafa
+Computer science PhD candidate at the University of Colorado Colorado Springs. I study reasoning in language models and build software for search, operations and commerce.
 
-## 👀 Areas of Interest
-- Advanced **AI and Machine Learning** applications, particularly in Machine Learning and NLP.
-- Developing robust, scalable software solutions for real-world challenges.
-- Exploring innovative methodologies in predictive modeling, algorithm optimization, and data-driven solutions.
+[Portfolio](https://asser22.github.io/Asser-Moustafa/) · [Research papers](https://scholar.google.com/citations?user=xyzSadIAAAAJ) · [Project atlas](https://github.com/Asser22/project-atlas) · [LinkedIn](https://www.linkedin.com/in/asser-moustafa/)
 
-## 💼 Notable Projects & Achievements
-- 🏆 **Lead Author in ISIITA and IEEE**: Published research AI and Machine Learning.
-- 🚀 **Software Engineering Intern at Collins Aerospace**: Developed a Jira automation tool that reduced backlog report load time from 4 minutes to 3 seconds, impacting 100+ engineers.
-- 👨‍🏫 **Mathematics Tutor & CS Preceptor**: Mentored over 60 students in advanced CS and math topics, enhancing comprehension and self-study efficiency.
+## Selected engineering work
 
-## 📫 Reach Me
-- 📧 Email: assernmoustafa2@gmail.com
-- 🔗 LinkedIn: [Asser Moustafa](https://www.linkedin.com/in/asser-moustafa/)
-- 🌐 GitHub Portfolio: Explore my projects and contributions here on GitHub!
+| Project | What you can explore |
+| --- | --- |
+| [Team Knowledge Assistant](https://github.com/Asser22/team-knowledge-assistant) | Permission-scoped retrieval and task counting in English and Egyptian Arabic. Includes synthetic fixtures and evaluation tools. |
+| [Maextro S800](https://github.com/Asser22/maextro-s800-megatrust) | A Flutter showroom and import configurator. [Try the showroom](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/). |
+| [Linux Systems Labs](https://github.com/Asser22/linux-systems-labs) | C examples of process coordination, queues and thread pools. |
+| [Influencer Marketing Agency](https://github.com/Asser22/influencer-marketing-agency) | A local Python toolkit for turning creator deliverables into schedules and briefs. |
+
+At Collins Aerospace, I built a reporting tool for a department of over 100 engineers. Asynchronous fetching cut report generation from four minutes to three seconds. [Read about the work](https://asser22.github.io/Asser-Moustafa/#experience) or [play the related 3D incident game](https://room-resume2.vercel.app/).
