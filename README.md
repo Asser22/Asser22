@@ -5,7 +5,7 @@
 **PhD student in Computer Science at UCCS ([LINC Lab](https://linc-lab-uccs.github.io/), advised by Jugal Kalita).**
 I study how LLM agents reason and behave, including their reasoning, personas and failure modes, and I build methods that make them more reliable.
 
-[Website](https://asser22.github.io/Asser-Moustafa/) · [Google Scholar](https://scholar.google.com/citations?user=xyzSadIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/asser-moustafa/) · [Resume](https://asser22.github.io/Asser-Moustafa/assets/Asser-Moustafa-Resume.pdf) · amoustaf@uccs.edu
+[Website](https://asser22.github.io/Asser-Moustafa/) · [Google Scholar](https://scholar.google.com/citations?user=xyzSadIAAAAJ) · [ORCID](https://orcid.org/0009-0008-9696-7764) · [LinkedIn](https://www.linkedin.com/in/asser-moustafa/) · [Resume](https://asser22.github.io/Asser-Moustafa/assets/Asser-Moustafa-Resume.pdf) · amoustaf@uccs.edu
 
 ## Research
 
@@ -32,5 +32,7 @@ I study how LLM agents reason and behave, including their reasoning, personas an
 | [Influencer Marketing Agency](https://github.com/Asser22/influencer-marketing-agency) | Local Python toolkit that turns creator deliverables into schedules and briefs. |
 
 **Industry.** Software Engineering Intern at Collins Aerospace (RTX), Summer 2023. Built a Jira and Confluence reporting tool for a department of 100+ engineers and cut report load time from 4 minutes to 3 seconds with asynchronous fetching.
+
+**Interactive.** [Walk through my work in a 3D room](https://the-spatial-resume.vercel.app/), or press Play Four Minutes and fix the Collins Aerospace incident yourself.
 
 [All repositories, grouped](https://github.com/Asser22/project-atlas)
