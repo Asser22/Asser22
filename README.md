@@ -31,6 +31,8 @@ I study how LLM agents reason and behave, including their reasoning, personas an
 | [Maextro S800 configurator](https://github.com/Asser22/maextro-s800-megatrust) | Flutter car configurator with import-cost estimates. [Live demo](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) |
 | [Influencer Marketing Agency](https://github.com/Asser22/influencer-marketing-agency) | Local Python toolkit that turns creator deliverables into schedules and briefs. |
 
+**Open source.** [agent-papers-daily](https://github.com/Asser22/agent-papers-daily): five new arXiv papers a day on LLM agents and reasoning. [us-grad-school-finder](https://github.com/Asser22/us-grad-school-finder): shortlist US grad schools for CS and AI from Department of Education data.
+
 **Industry.** Software Engineering Intern at Collins Aerospace (RTX), Summer 2023. Built a Jira and Confluence reporting tool for a department of 100+ engineers and cut report load time from 4 minutes to 3 seconds with asynchronous fetching.
 
 **Interactive.** [Walk through my work in a 3D room](https://the-spatial-resume.vercel.app/), or press Play Four Minutes and fix the Collins Aerospace incident yourself.
